@@ -1,0 +1,24 @@
+/**
+ * Example Block - Editor Styles
+ *
+ * @package {Vendor}\{PluginName}
+ * @since 1.0.0
+ */
+
+.wp-block- {
+    plugin-slug
+}
+
+-example-block {
+    /* Editor-specific styles */
+    min-height: 100px;
+}
+
+. {
+    plugin-slug
+}
+
+-block-content[data-is-placeholder-visible="true"] {
+    color: #999;
+    font-style: italic;
+}

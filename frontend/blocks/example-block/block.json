@@ -1,0 +1,27 @@
+{
+    "$schema": "https://schemas.wp.org/trunk/block.json",
+    "apiVersion": 2,
+    "name": "{plugin-slug}/example-block",
+    "title": "Example Block",
+    "category": "widgets",
+    "icon": "star-filled",
+    "description": "An example Gutenberg block",
+    "supports": {
+        "html": false,
+        "align": true
+    },
+    "textdomain": "{plugin-text-domain}",
+    "editorScript": "file:./index.js",
+    "editorStyle": "file:./editor.css",
+    "style": "file:./style.css",
+    "attributes": {
+        "content": {
+            "type": "string",
+            "default": ""
+        },
+        "heading": {
+            "type": "string",
+            "default": ""
+        }
+    }
+}

@@ -1,0 +1,40 @@
+/**
+ * Admin Styles
+ *
+ * @package {Vendor}\{PluginName}
+ * @since 1.0.0
+ */
+
+.{plugin-slug}-admin {
+	margin-top: 20px;
+}
+
+.{plugin-slug}-admin h2 {
+	margin-top: 30px;
+	margin-bottom: 15px;
+}
+
+.{plugin-slug}-content {
+	background: #fff;
+	padding: 20px;
+	border: 1px solid #ccd0d4;
+	border-radius: 4px;
+	margin-top: 20px;
+}
+
+.{plugin-slug}-content ul {
+	list-style: disc;
+	margin-left: 20px;
+	margin-bottom: 15px;
+}
+
+.{plugin-slug}-content ol {
+	list-style: decimal;
+	margin-left: 20px;
+	margin-bottom: 15px;
+}
+
+.{plugin-slug}-content li {
+	margin-bottom: 8px;
+	line-height: 1.6;
+}

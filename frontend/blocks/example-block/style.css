@@ -1,0 +1,39 @@
+/**
+ * Example Block - Frontend Styles
+ *
+ * @package {Vendor}\{PluginName}
+ * @since 1.0.0
+ */
+
+.wp-block- {
+    plugin-slug
+}
+
+-example-block {
+    padding: 20px;
+    border: 1px solid #e0e0e0;
+    border-radius: 4px;
+    background: #fff;
+}
+
+. {
+    plugin-slug
+}
+
+-block-heading {
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 1.5em;
+    font-weight: 600;
+    color: #1e1e1e;
+}
+
+. {
+    plugin-slug
+}
+
+-block-content {
+    margin: 0;
+    line-height: 1.6;
+    color: #4a4a4a;
+}
